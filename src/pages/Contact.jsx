@@ -62,7 +62,7 @@ export default function Contact() {
                   <Phone className="w-7 h-7 fill-[#C9A227] stroke-none" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-bold text-white">{garageInfo.phone}</h2>
+                  <p className="text-xl font-bold text-white">{garageInfo.phone}</p>
                 </div>
               </div>
 
@@ -83,7 +83,7 @@ export default function Contact() {
                   <WhatsAppIcon className="w-7 h-7 fill-emerald-400" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-bold text-white">{garageInfo.whatsapp}</h2>
+                  <p className="text-xl font-bold text-white">{garageInfo.whatsapp}</p>
                 </div>
               </div>
 
@@ -106,7 +106,7 @@ export default function Contact() {
                   <MapPin className="w-7 h-7 text-[#C9A227]" />
                 </div>
                 <div>
-                  <h2 className="text-sm font-bold text-white leading-snug">{garageInfo.address}</h2>
+                  <p className="text-sm font-bold text-white leading-snug">{garageInfo.address}</p>
                 </div>
               </div>
 

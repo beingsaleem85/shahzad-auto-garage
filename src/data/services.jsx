@@ -15,7 +15,7 @@ export const garageInfo = {
     weekdays: "Open 24/7 (24 Hours, 7 Days a Week)",
     emergency: "24/7 available in case of emergency"
   },
-  logo: "/logo/shahzad auto garage logo.webp"
+  logo: "/logo/shahzad-auto-garage-logo.webp"
 };
 
 export const servicesData = [
@@ -422,7 +422,7 @@ export const getAutoRepairSchema = () => ({
   "@id": "https://www.shahzadautogarage.com/#organization",
   "name": "Shahzad Auto Garage",
   "url": "https://www.shahzadautogarage.com",
-  "logo": "https://www.shahzadautogarage.com/logo/shahzad%20auto%20garage%20logo.webp",
+  "logo": "https://www.shahzadautogarage.com/logo/shahzad-auto-garage-logo.webp",
   "image": "https://www.shahzadautogarage.com/hero-bg.webp",
   "telephone": garageInfo.phoneRaw,
   "priceRange": "$$",
@@ -476,6 +476,16 @@ export const getServiceSchema = (service) => ({
   "description": service.metaDescription
 });
 
+// Flattens a string or JSX answer to plain text, so the FAQPage schema carries the
+// same answer that is shown on the page.
+const nodeToText = (node) => {
+  if (node === null || node === undefined || typeof node === 'boolean') return '';
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(nodeToText).join('');
+  if (React.isValidElement(node)) return nodeToText(node.props.children);
+  return '';
+};
+
 export const getFAQPageSchema = (faqList) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -484,7 +494,7 @@ export const getFAQPageSchema = (faqList) => ({
     "name": item.question,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": typeof item.answer === 'string' ? item.answer : "Contact Shahzad Auto Garage at +92 342 4793753 or via WhatsApp for full details."
+      "text": nodeToText(item.answer)
     }
   }))
 });

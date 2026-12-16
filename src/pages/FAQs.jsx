@@ -7,6 +7,7 @@ import { faqsData, garageInfo, getFAQPageSchema, getBreadcrumbSchema } from '../
 
 export default function FAQs() {
   const [openIndex, setOpenIndex] = useState(0);
+  const handleToggle = (idx) => setOpenIndex((current) => (current === idx ? null : idx));
 
   const faqSchemas = [
     getFAQPageSchema(faqsData),

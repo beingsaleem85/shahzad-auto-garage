@@ -57,8 +57,10 @@ async function prerender() {
 
     // Replace placeholders
     let html = template
-      .replace('<!-- app-head-placeholder -->', headTags)
-      .replace('<!-- app-html-placeholder -->', appHtml);
+      .replace('<!-- app-head-placeholder -->', () => headTags)
+      .replace('<!-- app-html-placeholder -->', () => appHtml);
+    // Function replacers insert the strings literally; a plain string would expand
+    // `$$`, `$&` etc. (this turned priceRange "$$" into "$" in the output).
 
     // Determine target output path
     let filePath;

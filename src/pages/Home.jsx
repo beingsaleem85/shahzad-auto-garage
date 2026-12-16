@@ -4,12 +4,13 @@ import { Phone, ArrowRight, ShieldCheck, MapPin, Clock, Award, CheckCircle2, Che
 import SEO, { trackEvent } from '../components/SEO';
 import ServiceCard from '../components/ServiceCard';
 import StatsCounter from '../components/StatsCounter';
-import { garageInfo, servicesData, trustPillars, faqsData, getAutoRepairSchema, getFAQPageSchema } from '../data/services';
+import { garageInfo, servicesData, trustPillars, getAutoRepairSchema } from '../data/services';
 
 export default function Home() {
+  // No FAQPage here: the homepage does not display these FAQs (they live on /faqs),
+  // and FAQ markup must match visible content.
   const homeSchemas = [
-    getAutoRepairSchema(),
-    getFAQPageSchema(faqsData.slice(0, 6))
+    getAutoRepairSchema()
   ];
 
   return (

@@ -22,6 +22,9 @@ export default function ServiceCard({ service }) {
         <img
           src={service.image}
           alt={service.title}
+          width="650"
+          height="433"
+          loading="lazy"
           className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
           decoding="async"
           onError={(e) => {

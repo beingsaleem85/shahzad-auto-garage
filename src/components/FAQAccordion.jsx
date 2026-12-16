@@ -40,11 +40,13 @@ export default function FAQAccordion({ faq, isOpen: controlledIsOpen, onToggle, 
         </div>
       </button>
 
-      {isOpen && (
-        <div className="px-5 pb-6 sm:px-6 pt-0 text-xs sm:text-sm text-gray-300 leading-relaxed border-t border-[#1F1F1F]/60 mt-1 pt-4">
-          <div className="font-light leading-relaxed">{faq.answer}</div>
-        </div>
-      )}
+      {/* Always rendered so the answer is in the prerendered HTML (FAQPage schema must match visible content). */}
+      <div
+        hidden={!isOpen}
+        className="px-5 pb-6 sm:px-6 pt-0 text-xs sm:text-sm text-gray-300 leading-relaxed border-t border-[#1F1F1F]/60 mt-1 pt-4"
+      >
+        <div className="font-light leading-relaxed">{faq.answer}</div>
+      </div>
     </div>
   );
 }

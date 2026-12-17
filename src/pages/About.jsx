@@ -153,7 +153,7 @@ export default function About() {
               <div className="text-xs font-bold text-[#E0C15A] uppercase tracking-wider">04 / Focus</div>
               <h3 className="text-base font-bold text-white">Customer-Focused</h3>
               <p className="text-xs text-gray-400 font-light leading-relaxed">
-                Direct phone and WhatsApp assistance, clear cost estimates, and straightforward advice.
+                Direct phone and WhatsApp assistance, cost estimates shared after inspection, and straightforward advice.
               </p>
             </div>
 

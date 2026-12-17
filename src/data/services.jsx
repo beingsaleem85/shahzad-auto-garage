@@ -52,7 +52,7 @@ Our master mechanics perform complete engine removal, deep cleaning, cylinder bo
     faqs: [
       {
         question: "How long does a complete engine overhaul take at Shahzad Auto Garage Islamabad?",
-        answer: "A complete engine overhaul typically takes 3 to 5 business days. This allows sufficient time for precision machining, micro-inspection, component replacement, torque reassembly, and thermal break-in testing."
+        answer: "The time and cost of an engine overhaul depend on the engine's condition, so we confirm both only after inspecting your vehicle. The work covers precision machining, micro-inspection, component replacement, torque reassembly, and thermal break-in testing."
       },
       {
         question: "What are the signs that my car needs an engine overhaul?",
@@ -152,7 +152,7 @@ At Shahzad Auto Garage in G-11/1 Islamabad, we utilize high-grade OBD-II diagnos
       },
       {
         question: "How long does a computerized OBD-II scan take?",
-        answer: "A standard OBD-II diagnostic scan takes approximately 20 to 30 minutes, during which we scan all electronic modules, review live parameter data, and provide a detailed diagnostic report."
+        answer: "The time depends on the vehicle and the fault, so we tell you after inspection. During the scan we check all electronic modules, review live parameter data, and provide a detailed diagnostic report."
       }
     ],
     gallery: [
@@ -403,7 +403,7 @@ export const trustPillars = [
   },
   {
     title: "Transparent Service",
-    desc: "Clear communication regarding required repairs, OEM replaced parts, and realistic repair timelines.",
+    desc: "Clear communication regarding required repairs, OEM replaced parts, and repair timelines confirmed after inspection.",
     icon: "Eye"
   },
   {

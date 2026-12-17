@@ -283,6 +283,38 @@ export default function Home() {
 
 
       {/* ---------------------------------------------------- */}
+      {/* 4b. SERVICE AREA: RAWALPINDI */}
+      {/* ---------------------------------------------------- */}
+      <section className="py-12 sm:py-16 bg-[#070707] border-t border-[#1A1A1A]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+          <div className="inline-flex items-center gap-2 text-[#E0C15A] text-xs font-bold uppercase tracking-widest">
+            <MapPin className="w-4 h-4" />
+            <span>Service Area</span>
+          </div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            Car Repair for Drivers from Islamabad and Rawalpindi
+          </h2>
+          <p className="text-sm sm:text-base text-gray-300 font-light leading-relaxed">
+            Shahzad Auto Garage also serves car owners from Rawalpindi. Bring your vehicle to our workshop at {garageInfo.address} for engine overhauling, brake service, electrical diagnostics, suspension repair, transmission repair and oil changes.
+          </p>
+          <p className="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
+            Every car is inspected first, and we confirm the time and cost of the work only after that inspection.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+            <Link to="/services" className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#E0C15A] hover:text-white transition-colors">
+              <span>View All Services</span>
+              <ChevronRight className="w-4 h-4" />
+            </Link>
+            <Link to="/contact" className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#E0C15A] hover:text-white transition-colors">
+              <span>Get Directions</span>
+              <ChevronRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+
+      {/* ---------------------------------------------------- */}
       {/* 5. FINAL DIRECT CALL CTA BANNER */}
       {/* ---------------------------------------------------- */}
       <section className="py-20 bg-gradient-to-r from-[#121212] via-[#17150D] to-[#121212] border-t border-b border-[#C9A227]/30 relative overflow-hidden">
